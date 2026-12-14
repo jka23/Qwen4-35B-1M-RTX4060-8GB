@@ -54,3 +54,9 @@ The generator refuses to overwrite an existing file. The replay command above is
 These were single-client measurements on one laptop, recorded in December 2026. The synthetic task explicitly told the model to ignore routine records before asking about them later. Direct and assisted questions ran in sequence, so the histories differ. The [tuning log](docs/experiments.md) includes the slower settings, prompt bias, a separate Chinese table, and limits of the tests.
 
 The repository contains original scripts, synthetic questions and selected measurements. Model weights, third-party runtimes, raw conversations, local settings and KV files stay outside the repository. If sharing a reproduction, report the profile, token counts, cache reuse, time to first token and decode time. Review any logs for private data first.
+
+## AI collaboration
+
+The project author set the goal of testing a million-token context on a laptop with 8 GiB of VRAM, provided the hardware and local deployment, and decided what to share publicly.
+
+**OpenAI Codex** assisted with tuning inference settings, writing the benchmark scripts and exact lookup module, checking the measurements against run logs, and preparing the English and Chinese documentation. The performance figures come from actual runs on the test laptop.
