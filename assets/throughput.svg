@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="574" viewBox="0 0 1100 574" role="img" aria-labelledby="title desc">
+<title id="title">Qwen4-35B-A3B · RTX 4060 Laptop | Decode throughput / 解码速度</title>
+<desc id="desc">A6 cold decode 52.3 tok/s at 258K. M3 cold 41.4, warm writing 51.61 tok/s at 1M. Cold M3 time to first token 890.72 seconds.</desc>
+<rect width="1100" height="574" rx="18" fill="#0e1c2c"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="46" font-size="27" fill="#f0f5fb" font-weight="700" text-anchor="start">Qwen4-35B-A3B    /    RTX 4060 Laptop    ·    8 GiB</text>
+<text x="1064" y="44" font-size="19" fill="#aabfd3" font-weight="500" text-anchor="end">KVMem  v0.20.poly2</text>
+<rect x="34" y="68" width="14.00" height="14" rx="3" fill="#77baff"/>
+<text x="60" y="81" font-size="17" fill="#77baff" font-weight="600" text-anchor="start">Cold decode  首轮解码</text>
+<rect x="292" y="68" width="14.00" height="14" rx="3" fill="#59dfba"/>
+<text x="318" y="81" font-size="17" fill="#59dfba" font-weight="600" text-anchor="start">Cached writing  复用前缀后写作</text>
+<text x="1064" y="81" font-size="18" fill="#aabfd3" font-weight="500" text-anchor="end">tok/s</text>
+<rect x="34" y="100" width="1032.00" height="1" rx="0" fill="#263d53"/>
+<text x="34" y="132" font-size="16" fill="#aabfd3" font-weight="400" text-anchor="start">Input / 输入</text>
+<text x="1058" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="end">Cold TTFT / 首字</text>
+<rect x="276.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="276.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">0</text>
+<rect x="370.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="370.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">10</text>
+<rect x="464.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="464.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">20</text>
+<rect x="558.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="558.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">30</text>
+<rect x="652.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="652.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">40</text>
+<rect x="746.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="746.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">50</text>
+<rect x="840.0" y="147" width="1.00" height="333" rx="0" fill="#263d53"/>
+<text x="840.0" y="132" font-size="16" fill="#aabfd3" font-weight="500" text-anchor="middle">60</text>
+<text x="34" y="173" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">A2</text>
+<text x="82" y="173" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">258K   USB + PLE</text>
+<text x="1058" y="173" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">211.81 s</text>
+<rect x="276" y="157" width="273.54" height="16" rx="4" fill="#77baff"/>
+<text x="559.54" y="171" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">29.1</text>
+<text x="34" y="211" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">A3</text>
+<text x="82" y="211" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">258K   NVMe weights</text>
+<text x="1058" y="211" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">212.86 s</text>
+<rect x="276" y="195" width="417.36" height="16" rx="4" fill="#77baff"/>
+<text x="703.36" y="209" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">44.4</text>
+<text x="34" y="249" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">A6</text>
+<text x="82" y="249" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">258K   All NVMe</text>
+<text x="1058" y="249" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">190.48 s</text>
+<rect x="276" y="233" width="491.62" height="16" rx="4" fill="#77baff"/>
+<text x="777.62" y="247" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">52.3</text>
+<text x="34" y="303" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">M1</text>
+<text x="82" y="303" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">1M       2 GiB · auto</text>
+<text x="1058" y="303" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">951.66 s</text>
+<rect x="276" y="287" width="342.16" height="16" rx="4" fill="#77baff"/>
+<text x="628.1600000000001" y="301" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">36.4</text>
+<rect x="276" y="311" width="469.49" height="16" rx="4" fill="#59dfba"/>
+<text x="755.4893907492333" y="325" font-size="16" fill="#59dfba" font-weight="700" text-anchor="start">49.95</text>
+<text x="34" y="375" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">M2</text>
+<text x="82" y="375" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">1M       1 GiB · 32</text>
+<text x="1058" y="375" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">825.55 s</text>
+<rect x="276" y="359" width="369.42" height="16" rx="4" fill="#77baff"/>
+<text x="655.42" y="373" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">39.3</text>
+<rect x="276" y="383" width="533.07" height="16" rx="4" fill="#59dfba"/>
+<text x="819.06505428591" y="397" font-size="16" fill="#59dfba" font-weight="700" text-anchor="start">56.71</text>
+<text x="34" y="447" font-size="17" fill="#77baff" font-weight="700" text-anchor="start">M3</text>
+<text x="82" y="447" font-size="16" fill="#f0f5fb" font-weight="500" text-anchor="start">1M       1 GiB · 32 · max</text>
+<text x="1058" y="447" font-size="17" fill="#f0f5fb" font-weight="500" text-anchor="end">890.72 s</text>
+<rect x="276" y="431" width="389.16" height="16" rx="4" fill="#77baff"/>
+<text x="675.1600000000001" y="445" font-size="16" fill="#77baff" font-weight="700" text-anchor="start">41.4</text>
+<rect x="276" y="455" width="485.10" height="16" rx="4" fill="#59dfba"/>
+<text x="771.097719048915" y="469" font-size="16" fill="#59dfba" font-weight="700" text-anchor="start">51.61</text>
+<rect x="34" y="496" width="1032.00" height="1" rx="0" fill="#263d53"/>
+<text x="34" y="526" font-size="16" fill="#aabfd3" font-weight="400" text-anchor="start">Cold = zero reused tokens. Cached writing pools 2 / 4 / 2 responses for M1 / M2 / M3. Decode excludes prefill.</text>
+<text x="34" y="553" font-size="16" fill="#aabfd3" font-weight="400" text-anchor="start">首轮前缀复用为零。M1、M2、M3 分别合并 2、4、2 次长回答。解码速度不含预填时间。</text>
+</g>
+</svg>

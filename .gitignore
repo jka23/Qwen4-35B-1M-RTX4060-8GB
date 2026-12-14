@@ -1,0 +1,27 @@
+# Allow only the publication tree. Keep local runs and private material outside Git.
+/*
+!/.gitignore
+!/.gitattributes
+!/README*.md
+!/docs/
+!/bench/
+!/scripts/
+!/data/
+!/retrieval/
+!/tests/
+!/assets/
+**/__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.gguf
+*.exe
+*.dll
+*.zip
+*.bin
+*.env*
+*.key
+*.pem
+*.local.*
+**/node_modules/
+**/.DS_Store

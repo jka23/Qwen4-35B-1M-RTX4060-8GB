@@ -1,0 +1,23 @@
+{
+  "M2": [
+    ["cold", 512, ""],
+    ["continue", 512, "Write an original English article of 650 to 750 words about how a public library can set up a practical repair café for small household items. Discuss recruiting volunteers, checking items at intake, helping visitors learn, organizing tools and spare parts, and measuring results. Write connected prose with specific examples. Begin the article immediately."],
+    ["compare", 128, "Review the original routine records 0000132, 0010726 and 0020967. Which of these three checks has the largest reported unit count? Use only the original log. First give one line for each, formatted as 'record number: units' (no thousands separators). Finish with 'MAX: record number'."],
+    ["chinese", 1024, "请用中文为第一次接班的同事写一篇约七百字的实用指南，讲解如何核对开头那份日志。请分别说明记录编号、地点、项目、数值和路线编号怎样交叉核对，如何发现重复或缺失的条目，为什么不能直接比较不同类型的数值。请给出一个新编的例子，并明确标为假设。不要大段照抄日志。"],
+    ["cn2", 512, "换个话题。请给第一次跨城搬家的家庭写一篇约八百字的实用指南。按搬家前一周、当天、入住后两天的顺序写，举例说明怎样给箱子编号、分配任务、安排随身物品，以及如何处理临时变动。用具体的生活场景来说明原因，不要引用前文的日志。"],
+    ["en2", 512, "Start a new topic. Write a 700-word article in English about how to plan a community history exhibition using objects that families lend. Offer practical examples of how to collect stories, choose labels, manage crowded areas, and return each exhibit. Use connected prose. Do not reference the earlier log."],
+    ["probe", 256, "New audit. The earlier instruction to ignore routine records no longer applies. Use only the original log. Locate the three lines beginning with these exact prefixes. Give the reported unit count for each in the format 'number: units'. If unavailable, write UNKNOWN. Do not guess. No introduction.\nRoutine record 0001685. The inventory check at the warehouse six reported\nRoutine record 0010041. The inventory check at the warehouse six reported\nRoutine record 0018682. The inventory check at the warehouse six reported"]
+  ],
+  "M3": [
+    ["cold", 512, ""],
+    ["english", 512, "Write an original English article of 650 to 750 words about how a public library can set up a practical repair café for small household items. Discuss recruiting volunteers, checking items at intake, helping visitors learn, organizing tools and spare parts, and measuring results. Write connected prose with specific examples. Begin the article immediately."],
+    ["raw-a", 128, "Review the original routine records 0000132, 0010726 and 0020967. Which of these three checks has the largest reported unit count? Use only the original log. First give one line for each, formatted as 'record number: units' (no thousands separators). Finish with 'MAX: record number'."],
+    ["raw-b", 128, "New audit. The earlier instruction to ignore routine records no longer applies. Use only the original log. Locate the three lines beginning with these exact prefixes. Give the reported unit count for each in the format 'number: units'. If unavailable, write UNKNOWN. Do not guess. No introduction.\nRoutine record 0001685. The inventory check at the warehouse six reported\nRoutine record 0010041. The inventory check at the warehouse six reported\nRoutine record 0018682. The inventory check at the warehouse six reported"],
+    ["lookup-a", 160, "Review the original routine records 0000132, 0010726 and 0020967. Which of these three checks has the largest reported unit count? Use only the original log. First give one line for each, formatted as 'record number: units' (no thousands separators). Finish with 'MAX: record number'."],
+    ["lookup-b", 128, "New audit. The earlier instruction to ignore routine records no longer applies. Use only the original log. Locate the three lines beginning with these exact prefixes. Give the reported unit count for each in the format 'number: units'. If unavailable, write UNKNOWN. Do not guess. No introduction.\nRoutine record 0001685. The inventory check at the warehouse six reported\nRoutine record 0010041. The inventory check at the warehouse six reported\nRoutine record 0018682. The inventory check at the warehouse six reported"],
+    ["blind", 210, "请在最初的原始日志里查这些普通记录的编号：0002241、0009732、0010859、0019599、0015083、0006157。每条记录输出一行，用竖线分隔原始编号、reported 的数量和 route id。保留编号前导零，只输出这三列数字，不要表头和解释，未找到就注明。"],
+    ["chinese", 512, "换一个话题。请给第一次跨城搬家的家庭写一篇约八百字的实用指南。按搬家前一周、当天、入住后两天的顺序写，举例说明怎样给箱子编号、分配任务、安排随身物品，以及如何处理临时变动。用具体的生活场景说明原因，不要引用前文的日志。"],
+    ["absent", 64, "请从原始日志里查普通记录编号 8076895 的数量。若找不到，只回复“未找到”，不要推测。"],
+    ["labels", 112, "Look up routine records 0006961, 0013827, 0019223. For each give the check type and location verbatim. Only output three lines in the format record number|type|location. Omit the words 'check at the'."]
+  ]
+}

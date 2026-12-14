@@ -1,0 +1,31 @@
+phase,id,field,expected,observed,correct
+raw-a,0000132,count,9062,6974,0
+raw-a,0010726,count,3405,5609,0
+raw-a,0020967,count,5662,7079,0
+raw-b,0001685,count,7641,7623,0
+raw-b,0010041,count,6217,5894,0
+raw-b,0018682,count,3348,2525,0
+lookup-a,0000132,count,9062,9062,1
+lookup-a,0010726,count,3405,3405,1
+lookup-a,0020967,count,5662,5662,1
+lookup-b,0001685,count,7641,7641,1
+lookup-b,0010041,count,6217,6217,1
+lookup-b,0018682,count,3348,3348,1
+blind,0002241,count,1005,1005,1
+blind,0002241,route,578324,578324,1
+blind,0009732,count,7471,7471,1
+blind,0009732,route,98716,98716,1
+blind,0010859,count,797,797,1
+blind,0010859,route,454864,454864,1
+blind,0019599,count,4237,4237,1
+blind,0019599,route,330229,330229,1
+blind,0015083,count,8069,8069,1
+blind,0015083,route,114751,114751,1
+blind,0006157,count,2201,2201,1
+blind,0006157,route,339397,339397,1
+labels,0006961,subject,inventory,inventory,1
+labels,0006961,location,north dock,north dock,1
+labels,0013827,subject,delivery,delivery,1
+labels,0013827,location,control room,control room,1
+labels,0019223,subject,lighting,lighting,1
+labels,0019223,location,survey tower,survey tower,1
