@@ -34,7 +34,9 @@ Rates are output tokens per second. Each profile had one full cold read with the
 
 - **For shorter work**, A6 used a 262,144-position window and cut the first wait substantially.
 - **For long conversations**, M2 was fastest on this sample of cached writing. M3 was the final configuration used for the retrieval tests. The last M3 turn occupied 1,048,162 of 1,048,576 positions, leaving only 414.
-- **For exact values**, keep the source accessible. The [local text matcher](retrieval/lookup.mjs) reads user text. [DeepSeek Harness](docs/harness.md) searched a workspace file with built-in tools and reached 18/18 plus a correct missing ID. Its largest request in that run was just 28,253 tokens.
+- **For exact values**, keep the source accessible. The [local text matcher](retrieval/lookup.mjs) reads user text. In [run H2](docs/harness.md#measured-results), DeepSeek Harness (DSH) used built-in file search to recover all 18 fields and correctly flag one missing ID.
+
+**The engine averaged 79.07 tok/s during decoding on DSH file-search tasks.** Across [five CLI runs](data/harness.csv) (H1–H5, including the failed lookup in H4), the engine generated 21,644 tokens in 273.735 seconds. DSH searched the million-token file on demand. The largest single input was 28,253 tokens. The count includes reasoning and tool-call tokens. Timing excludes prefill and tool execution.
 
 ## Verify the results without a GPU
 
